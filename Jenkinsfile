@@ -3,7 +3,7 @@ pipeline{
     stages{
         stage('Code'){
             steps{
-                git url: 'https://github.com/manapanda1/SKY_MYST.git',branch:'master'
+                git url: 'https://github.com/manapanda1/SKY_MYST.git',branch:'main'
             }
         }
         stage('Build & Test'){

@@ -12,4 +12,4 @@ services:
     ports:
       - "8000:80"
 
-    restart: unless-stopped
+    

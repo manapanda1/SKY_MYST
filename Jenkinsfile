@@ -8,7 +8,7 @@ pipeline{
         }
         stage('Build & Test'){
             steps{
-                sh 'docker build . -t manapanda/node-todo-test:latest'
+                sh 'docker build . -t manapanda/node-todo-test:latest .'
             }
         }
          stage('Push') {
